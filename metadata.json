@@ -1,0 +1,6 @@
+{
+  "name": "Reproductor Mix",
+  "description": "App Android de música moderna en español para reproducir las canciones de tu celular.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
